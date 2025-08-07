@@ -1,0 +1,26 @@
+{
+    "name": "react-component-structure",
+    "version": "0.0.0",
+    "license": "MIT",
+    "author": "Sergey Shpadyrev",
+    "keywords": [],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/sergeyshpadyrev/react-component-structure"
+    },
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc"
+    },
+    "description": "Definite React component structure",
+    "devDependencies": {
+        "@types/node": "^22.5.2",
+        "@types/react": "^18.3.4",
+        "ts-node": "^10.9.2",
+        "tslib": "^2.7.0",
+        "typescript": "^5.5.4"
+    },
+    "peerDependencies": {
+        "react": ">=16"
+    }
+}
