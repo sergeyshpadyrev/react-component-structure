@@ -1,6 +1,8 @@
 ![workflow](https://github.com/sergeyshpadyrev/react-component-structure/actions/workflows/main.yml/badge.svg)
 [![npm version](https://badge.fury.io/js/react-component-structure.svg)](https://badge.fury.io/js/react-component-structure)
 
+If you like this project please support it with a star on Github 🌟
+
 # React component structure
 
 This is a specification to enforce structure for React components
